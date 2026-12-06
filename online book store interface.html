@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Book Store</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f2f2f2;
+}
+header {
+    background: #263b63;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav {
+    background: #172b4d;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+nav a:hover {
+    color: orange;
+}
+.welcome {
+    text-align: center;
+    padding: 25px;
+    background: #dce6f5;
+}
+input {
+    padding: 10px;
+    width: 200px;
+}
+button {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+h2 {
+    text-align: center;
+    color: #263b63;
+}
+.books {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+.book {
+    background: white;
+    width: 180px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px gray;
+}
+.book img {
+    width: 130px;
+    height: 160px;
+}
+.book p {
+    color: green;
+    font-weight: bold;
+}
+footer {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>ONLINE BOOK STORE</h1>
+<p>Your Favourite Books Are Here!</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#books">Books</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="welcome">
+<h2>Welcome to Our Book Store</h2>
+<p>Find Your Favourite Books Here!</p>
+<input type="text" placeholder="Search Books">
+<button>Search</button>
+</div>
+
+<h2 id="books">Available Books</h2>
+
+<div class="books">
+<div class="book">
+<img src="https://covers.openlibrary.org/b/id/10521270-L.jpg" alt="Book">
+<h3>Harry Potter</h3>
+<p>Price: ₹350</p>
+<button>Buy Now</button>
+</div>
+
+<div class="book">
+<img src="https://covers.openlibrary.org/b/id/8231856-L.jpg" alt="Book">
+<h3>Science Book</h3>
+<p>Price: ₹250</p>
+<button>Buy Now</button>
+</div>
+
+<div class="book">
+<img src="https://covers.openlibrary.org/b/id/11153278-L.jpg" alt="Book">
+<h3>Technology</h3>
+<p>Price: ₹400</p>
+<button>Buy Now</button>
+</div>
+</div>
+
+<div id="contact">
+<h2>Contact Us</h2>
+<p>Email: bookstore@gmail.com</p>
+<p>Phone: 9876543210</p>
+</div>
+
+<footer>
+<p>© 2026 Online Book Store</p>
+</footer>
+
+</body>
+</html>
